@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Loom Monitoring App</title>
+    <style>
+        body { font-family: sans-serif; margin: 2em; }
+        h1 { color: #333; }
+        ul { list-style-type: none; padding: 0; }
+        li { background: #f4f4f4; margin: 5px 0; padding: 10px; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <h1>Our Looms</h1>
+    <ul>
+        {% for loom in looms %}
+            <li>{{ loom[1] }} (RPM: {{ loom[2] }})</li>
+        {% else %}
+            <li>No looms found in the database.</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
